@@ -8,13 +8,13 @@
 
 ---
 
-### 🧩 Overview
+### Overview
 `telemetry-pipeline` processes synthetic sensor data through validation, normalization, enrichment, feature computation, scoring, and alert generation.  
 It demonstrates clean production architecture: logging, metrics, Pydantic configs, persistence, packaging, and Docker reproducibility.
 
 ---
 
-### 🚀 Features
+### Features
 - Modular generator-based pipeline (`ingest → compute → pipeline → store`)
 - Pydantic + `pydantic-settings` configuration system
 - Feature extraction + sigmoid-based health scoring
@@ -24,7 +24,7 @@ It demonstrates clean production architecture: logging, metrics, Pydantic config
 
 ---
 
-### ⚙️ Installation
+### Installation
 From **PyPI (Test)**  
 ```bash
 pip install telemetry-pipeline
@@ -39,7 +39,7 @@ pip install -e .
 
 ---
 
-### 💻 CLI Usage
+### CLI Usage
 ```bash
 telemetry initdb          # Initialize database schema
 telemetry bench           # Run benchmark simulation
@@ -48,7 +48,7 @@ telemetry report          # Generate Markdown summary report
 
 ---
 
-### 🐳 Docker Usage
+### Docker Usage
 ```bash
 # Run benchmark
 docker run --rm telemetry-pipeline bench
@@ -62,7 +62,7 @@ docker run --rm \
 
 ---
 
-### 📊 Example Output
+### Example Output
 ```
 Benchmark complete: 100000 events in 17.18s → 5821.1 EPS
 Report written to reports/summary.md
@@ -70,7 +70,7 @@ Report written to reports/summary.md
 
 ---
 
-### 🧠 Project Structure
+### Project Structure
 ```
 src/telemetry/
 ├── cli/          # CLI commands (Click)
@@ -83,7 +83,7 @@ src/telemetry/
 
 ---
 
-### 🧾 License
+### License
 MIT License © 2025 George Korlos  
 
 ---
