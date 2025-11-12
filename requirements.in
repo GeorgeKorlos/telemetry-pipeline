@@ -1,0 +1,5 @@
+pydantic
+structlog
+click
+pytest
+mypy

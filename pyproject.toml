@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel", "build"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telemetry-pipeline"
+version = "0.1.0"
+description = "Telemetry ETL and anomaly scoring pipeline"
+authors = [{ name = "Korleone" }]
+readme = "README.md"
+license = { file = "MIT"}
+requires-python = ">=3.12"
+
+dependencies = [
+  "click",
+  "pandas",
+  "pyarrow",
+  "structlog",
+  "pydantic",
+  "pydantic-settings",
+  "requests",
+  "tabulate"
+]
+
+keywords = ["telemetry", "etl", "analytics", "anomaly", "pipeline"]
+classifiers = [
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux"
+]
+
+[project.scripts]
+telemetry = "telemetry.cli.main:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

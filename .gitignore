@@ -1,0 +1,49 @@
+# Virtual environment
+.venv/
+.python-version
+.venv*/
+venv/
+.env/
+.venv_release
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Environment and lock files
+.env
+*.lock
+
+# Logs and outputs
+*.log
+data/
+reports/
+
+# Notebooks and profiles
+*.ipynb_checkpoints
+.prof
+.profile
+*.svg
+*.png
+
+# IDE / editor configs
+.vscode/
+.idea/
+
+# Coverage and test artifacts
+.coverage
+htmlcov/
+pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+../week*/
