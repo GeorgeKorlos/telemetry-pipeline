@@ -46,4 +46,5 @@ pytest_cache/
 Thumbs.db
 
 
-../week*/
+../week*/telemetry-pipeline_v0.1.0.tar
+dist/
